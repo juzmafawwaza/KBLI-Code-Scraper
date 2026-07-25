@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kbli-code-scraper"
+version = "0.1.0"
+description = "Scraper for Indonesian KBLI 2025 classification codes."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12.0",
+    "cloudscraper>=1.2.71",
+]
+
+[project.scripts]
+kbli-code-scraper = "kbli_code_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
