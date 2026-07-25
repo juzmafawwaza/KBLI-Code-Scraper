@@ -1,7 +1,5 @@
 import argparse
 
-from kbli_code_scraper.business.kbli import main as run_kbli
-
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
@@ -9,6 +7,9 @@ def main(argv: list[str] | None = None) -> int:
         description="Scrape Indonesian KBLI 2025 classification codes.",
     )
     parser.parse_args(argv)
+
+    from kbli_code_scraper.business.kbli import main as run_kbli
+
     run_kbli()
     return 0
 
